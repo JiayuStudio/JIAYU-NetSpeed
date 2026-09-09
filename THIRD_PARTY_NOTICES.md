@@ -17,3 +17,5 @@ This is an independently maintained derivative, not an official release from or 
 ## Assets and fonts
 
 The app icon was generated with OpenAI ImageGen for this project. Public releases do not redistribute the proprietary local font files used in the personal package. System fonts are used by default; users can select fonts installed on their Mac.
+
+The personal font-bundled edition is restricted to non-commercial use of its embedded fonts. Font copyright remains with the original rights holders; the applicable font license governs actual use. The project's MIT source-code license does not license those fonts. They are not included in this public repository or its release assets.
